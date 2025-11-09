@@ -1,1 +1,69 @@
-123
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>我的网站</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .container {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px 60px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+      max-width: 90%;
+    }
+    h1 {
+      font-size: 3.5rem;
+      margin: 0 0 20px 0;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    p {
+      font-size: 1.3rem;
+      margin: 10px 0;
+      opacity: 0.9;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 30px;
+      background: #fff;
+      color: #667eea;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>欢迎来到我的网站！</h1>
+    <p>网站已经成功上线</p>
+    <p>基于 Cloudflare / GitHub Pages 全球加速</p>
+    <a href="https://github.com" target="_blank" class="btn">查看 GitHub</a>
+  </div>
+  <footer>© 2025 我的网站 • 部署用时不到 2 分钟</footer>
+</body>
+</html>
